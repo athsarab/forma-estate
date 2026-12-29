@@ -9,7 +9,7 @@ import {
   Sparkles,
   Search,
   Phone,
-  Compass,
+  Compass, 
   SlidersHorizontal,
 } from "lucide-react";
 
